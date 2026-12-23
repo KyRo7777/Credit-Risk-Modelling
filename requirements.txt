@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+shap
+streamlit
+pytest
+nbformat
+nbclient
+ipykernel
+pypdf

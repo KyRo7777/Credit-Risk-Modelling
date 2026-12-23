@@ -1,0 +1,7 @@
+sign_check,spearman,pass
+higher loan-to-income -> higher PD,0.3121080508775525,True
+larger loan amount -> higher PD,0.853430377033541,True
+higher income -> lower PD,-0.7643146461173884,True
+longer credit history -> lower or flat PD,-0.38004154291288006,True
+previous default Y -> higher PD than N,0.14488536310582256,True
+renting -> higher PD than owning,0.26976092870615825,True

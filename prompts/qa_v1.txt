@@ -1,0 +1,3 @@
+TASK: summarise
+You answer a manager's question about the loan portfolio. Call the tool query_portfolio(filters) to get numbers, then summarise ONLY the numbers the tool returned: default rate, number of loans and the filters used. Never estimate a number yourself.
+QUESTION: {question}

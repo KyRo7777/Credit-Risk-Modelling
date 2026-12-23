@@ -1,0 +1,14 @@
+test,model,value,pass
+Generalisation (5-fold CV AUC std < 0.01),"Logistic Regression (balanced), with grade and rate",0.004203932390248851,True
+Overfitting (train - test AUC < 0.03),"Logistic Regression (balanced), with grade and rate",0.0007145276745840201,True
+Stability (PSI train vs test < 0.1),"Logistic Regression (balanced), with grade and rate",0.00288164984003225,True
+Generalisation (5-fold CV AUC std < 0.01),"Gradient Boosting (HistGB), with grade and rate",0.004086772868307595,True
+Overfitting (train - test AUC < 0.03),"Gradient Boosting (HistGB), with grade and rate",0.02426374697808087,True
+Stability (PSI train vs test < 0.1),"Gradient Boosting (HistGB), with grade and rate",0.005795623642389227,True
+Generalisation (5-fold CV AUC std < 0.01),"Logistic Regression, without grade and rate",0.0030144135675315657,True
+Overfitting (train - test AUC < 0.03),"Logistic Regression, without grade and rate",-0.00011902636613270179,True
+Stability (PSI train vs test < 0.1),"Logistic Regression, without grade and rate",0.0034760561102340323,True
+Generalisation (5-fold CV AUC std < 0.01),"Gradient Boosting (HistGB), without grade and rate",0.003548555958085345,True
+Overfitting (train - test AUC < 0.03),"Gradient Boosting (HistGB), without grade and rate",0.027402107983915736,True
+Stability (PSI train vs test < 0.1),"Gradient Boosting (HistGB), without grade and rate",0.00195958715870229,True
+Calibration (max decile gap <= 0.05),"Gradient Boosting (HistGB), without grade and rate",0.044445778718785134,True

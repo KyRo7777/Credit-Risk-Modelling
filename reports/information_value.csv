@@ -1,0 +1,12 @@
+feature,iv,strength
+loan-to-income ratio,0.9269989759931483,very strong (suspect)
+lender grade,0.8823233225641454,very strong (suspect)
+interest rate,0.7348355725864215,very strong (suspect)
+income,0.4607861903619297,strong
+home ownership,0.37552839864513476,strong
+previous default,0.16401264013226072,medium
+loan purpose,0.09587680286504491,weak
+loan amount,0.07367556968155832,weak
+employment length,0.0537717069868042,weak
+age,0.005756328249030793,useless
+credit history length,0.0035390126915136105,useless

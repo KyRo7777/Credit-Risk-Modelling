@@ -1,0 +1,10 @@
+{
+  "llm": "offline-stub",
+  "applicants": 100,
+  "faithful": 100,
+  "numbers": 100,
+  "protected": 100,
+  "consistent": 100,
+  "qa_questions": 20,
+  "qa_correct": 20
+}

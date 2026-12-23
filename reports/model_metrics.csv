@@ -1,0 +1,5 @@
+model,roc_auc,pr_auc,ks,train_auc,cv_auc_mean,cv_auc_std,brier
+"Logistic Regression (balanced), with grade and rate",0.8691,0.6934,0.5884,0.8698,0.8692,0.0042,0.1453
+"Gradient Boosting (HistGB), with grade and rate",0.949,0.9066,0.7586,0.9733,0.9473,0.0041,0.0506
+"Logistic Regression, without grade and rate",0.8179,0.6289,0.4894,0.8178,0.8174,0.003,0.1709
+"Gradient Boosting (HistGB), without grade and rate",0.9084,0.8236,0.6438,0.9358,0.9001,0.0035,0.0814
